@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valhalla Plumbing & Heating</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #1c1c1c;
+    }
+
+    header {
+      background: #0b2c4d;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    nav {
+      background: #061a2e;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url("https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1400&q=80");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #ffb703;
+      color: #000;
+      padding: 14px 24px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #0b2c4d;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      color: #0b2c4d;
+    }
+
+    .about {
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+      line-height: 1.6;
+    }
+
+    .contact {
+      background: #0b2c4d;
+      color: white;
+      text-align: center;
+      border-radius: 10px;
+      padding: 40px 20px;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    footer {
+      background: #061a2e;
+      color: white;
+      text-align: center;
+      padding: 18px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Valhalla Plumbing & Heating</h1>
+    <p>Reliable plumbing and heating services in Chilliwack, BC</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Professional Plumbing & Heating You Can Trust</h1>
+    <p>Serving Chilliwack and surrounding areas with honest service, clean work, and dependable repairs.</p>
+    <a href="#contact" class="btn">Request a Free Quote</a>
+  </div>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Plumbing Repairs</h3>
+        <p>Fast help for leaks, clogged drains, broken pipes, toilets, sinks, and other plumbing problems.</p>
+      </div>
+
+      <div class="card">
+        <h3>Heating Services</h3>
+        <p>Heating repairs, maintenance, and service to help keep your home warm and comfortable.</p>
+      </div>
+
+      <div class="card">
+        <h3>Installations</h3>
+        <p>Professional installs for fixtures, water lines, hot water tanks, and plumbing systems.</p>
+      </div>
+
+      <div class="card">
+        <h3>Emergency Service</h3>
+        <p>Quick response when plumbing or heating problems happen at the worst time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Valhalla Plumbing & Heating</h2>
+    <div class="about">
+      <p>
+        Valhalla Plumbing & Heating is a local service business based in Chilliwack, BC.
+        The goal is simple, provide reliable plumbing and heating work with honest communication
+        and quality service. Whether it is a small repair or a bigger job, customers can expect
+        clean work, friendly service, and dependable results.
+      </p>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="cards">
+      <div class="card">
+        <p>“Great service and very professional. They showed up on time and fixed the issue fast.”</p>
+        <strong>- Local Customer</strong>
+      </div>
+
+      <div class="card">
+        <p>“Fair pricing and clean work. I would definitely call them again.”</p>
+        <strong>- Chilliwack Homeowner</strong>
+      </div>
+
+      <div class="card">
+        <p>“Helpful, honest, and easy to deal with. Highly recommend.”</p>
+        <strong>- Residential Client</strong>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Get In Touch</h2>
+      <p>Need plumbing or heating help in Chilliwack?</p>
+      <p><strong>Phone:</strong> (604) 000-0000</p>
+      <p><strong>Email:</strong> info@valhallaplumbing.ca</p>
+      <a href="tel:6040000000" class="btn">Call Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Valhalla Plumbing & Heating. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
